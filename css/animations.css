@@ -1,0 +1,99 @@
+/* =============================================
+   animations.css — Daniel Portfolio
+   ============================================= */
+
+/* ---------- Blink ---------- */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+/* ---------- Scroll pulse ---------- */
+@keyframes scrollPulse {
+  0%, 100% { opacity: 1; transform: scaleY(1); }
+  50%       { opacity: .3; transform: scaleY(.6); }
+}
+
+/* ---------- Glitch ---------- */
+.glitch { position: relative; }
+.glitch::before,
+.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+.glitch::before {
+  color: #0ff;
+  clip-path: polygon(0 20%, 100% 20%, 100% 40%, 0 40%);
+  animation: glitch-top 4s infinite linear;
+  left: 2px;
+}
+.glitch::after {
+  color: #f0f;
+  clip-path: polygon(0 60%, 100% 60%, 100% 80%, 0 80%);
+  animation: glitch-bot 4s infinite linear;
+  left: -2px;
+}
+
+@keyframes glitch-top {
+  0%, 90%, 100% { transform: translate(0); opacity: 0; }
+  92%            { transform: translate(-3px, 1px); opacity: .8; }
+  94%            { transform: translate(3px, -1px); opacity: .8; }
+  96%            { transform: translate(-2px, 2px); opacity: .8; }
+  98%            { transform: translate(0); opacity: 0; }
+}
+@keyframes glitch-bot {
+  0%, 88%, 100% { transform: translate(0); opacity: 0; }
+  90%            { transform: translate(3px, -1px); opacity: .7; }
+  92%            { transform: translate(-3px, 1px); opacity: .7; }
+  96%            { transform: translate(0); opacity: 0; }
+}
+
+/* ---------- Fade in on scroll ---------- */
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Stagger children ---------- */
+.fade-in:nth-child(1) { transition-delay: .0s; }
+.fade-in:nth-child(2) { transition-delay: .1s; }
+.fade-in:nth-child(3) { transition-delay: .2s; }
+.fade-in:nth-child(4) { transition-delay: .3s; }
+.fade-in:nth-child(5) { transition-delay: .4s; }
+
+/* ---------- Scan line overlay (subtle) ---------- */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.04) 2px,
+    rgba(0, 0, 0, 0.04) 4px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* ---------- Respect reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}

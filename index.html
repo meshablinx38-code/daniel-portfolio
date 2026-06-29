@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Agyei Ofori Daniel — Cybersecurity Student, Penetration Tester & Full-Stack Developer based in Ghana." />
+  <title>Agyei Ofori Daniel | Cybersecurity & Dev</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;400;500;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>AOD<span class="logo-bracket">]</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="blink-cursor">█</span> Initializing profile...</p>
+      <h1 class="hero-name glitch" data-text="Agyei Ofori Daniel">Agyei Ofori Daniel</h1>
+      <p class="hero-roles">
+        <span id="typed-roles"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-location">
+        <i class="fas fa-map-marker-alt"></i> Kumasi, Ghana &nbsp;·&nbsp;
+        <i class="fas fa-graduation-cap"></i> UMaT — BSc Cybersecurity
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+        <a href="assets/Daniel_CV.pdf" class="btn btn-ghost" target="_blank">
+          <i class="fas fa-download"></i> Download CV
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://linkedin.com/in/daniel-agyei-b31950270" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/meshablinx38-code" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:meshablinx38@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About <span class="accent">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-photo">
+          <div class="photo-frame">
+            <img src="assets/img/profile.jpg" alt="Agyei Ofori Daniel" />
+            <div class="photo-border"></div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>
+            I'm a <strong>Level 400 Cybersecurity student</strong> at the University of Mines and Technology (UMaT), Tarkwa — with hands-on experience in penetration testing, full-stack web development, and network security.
+          </p>
+          <p>
+            Beyond the terminal, I'm a freelance developer, digital designer, and musician who brings the same systems-thinking to code, music production, and community impact.
+          </p>
+          <div class="about-facts">
+            <div class="fact">
+              <span class="fact-number">3+</span>
+              <span class="fact-label">Years Freelancing</span>
+            </div>
+            <div class="fact">
+              <span class="fact-number">15+</span>
+              <span class="fact-label">Design Projects</span>
+            </div>
+            <div class="fact">
+              <span class="fact-number">20+</span>
+              <span class="fact-label">Music Tracks</span>
+            </div>
+            <div class="fact">
+              <span class="fact-number">40+</span>
+              <span class="fact-label">People Trained</span>
+            </div>
+          </div>
+          <div class="about-languages">
+            <span class="tag">English — Fluent</span>
+            <span class="tag">Twi — Native</span>
+            <span class="tag">French — Basic</span>
+            <span class="tag">Russian — Basic</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3><i class="fas fa-shield-alt"></i> Cybersecurity & Networking</h3>
+          <div class="skill-items">
+            <div class="skill-item" data-level="85">
+              <span>Kali Linux</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="80">
+              <span>Metasploit</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="75">
+              <span>Burp Suite</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="78">
+              <span>Wireshark</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="72">
+              <span>Nmap</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="65">
+              <span>Splunk / pfSense</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-code"></i> Programming & Development</h3>
+          <div class="skill-items">
+            <div class="skill-item" data-level="82">
+              <span>Python</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="88">
+              <span>JavaScript</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="85">
+              <span>PHP / Laravel</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="80">
+              <span>HTML / CSS</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="70">
+              <span>Flutter</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-item" data-level="75">
+              <span>SQL / MySQL</span><div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-server"></i> Systems & Administration</h3>
+          <div class="skill-tags">
+            <span class="tag">Linux Admin</span>
+            <span class="tag">Windows Server</span>
+            <span class="tag">Bash Scripting</span>
+            <span class="tag">CMD</span>
+            <span class="tag">Hardware Repair</span>
+            <span class="tag">System Troubleshooting</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3><i class="fas fa-paint-brush"></i> Creative Tools</h3>
+          <div class="skill-tags">
+            <span class="tag">Canva</span>
+            <span class="tag">CapCut</span>
+            <span class="tag">FL Studio</span>
+            <span class="tag">Ableton Live</span>
+            <span class="tag">PosterMyWall</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="security">Security</button>
+        <button class="filter-btn" data-filter="dev">Development</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card" data-category="security dev">
+          <div class="project-header">
+            <span class="project-tag">Security · Web</span>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>CyberSafe Campaign</h3>
+          <p>A cybersecurity awareness web platform targeting public education. Delivered training to 40+ individuals at community and retail settings on phishing, threat prevention, and safe digital habits.</p>
+          <div class="project-stack">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
+          </div>
+          <div class="project-grade">Grade: <strong>75%</strong></div>
+        </div>
+
+        <div class="project-card" data-category="dev">
+          <div class="project-header">
+            <span class="project-tag">Full-Stack · E-Commerce</span>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Secure E-Commerce App</h3>
+          <p>A full online shopping platform with secure authentication, data validation, SQL sanitization, and end-to-end secure coding practices from front-end forms to back-end database interactions.</p>
+          <div class="project-stack">
+            <span>Laravel</span><span>PHP</span><span>MySQL</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="security">
+          <div class="project-header">
+            <span class="project-tag">Penetration Testing</span>
+          </div>
+          <h3>Pentest & System Exploitation Lab</h3>
+          <p>Vulnerability assessments and penetration tests on simulated Windows and Linux environments. Performed security bypass testing and documented detailed findings with remediation steps.</p>
+          <div class="project-stack">
+            <span>Metasploit</span><span>Wireshark</span><span>Nmap</span><span>Burp Suite</span><span>Kali Linux</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section id="experience" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">Oct 2024 – Nov 2024</span>
+              <span class="timeline-badge">Internship</span>
+            </div>
+            <h3>Field Operations Intern</h3>
+            <h4>MTN Ghana — Kumasi</h4>
+            <ul>
+              <li>Deployed fiber optic connectivity infrastructure to residential customers</li>
+              <li>Configured and tested network equipment for secure, stable connections</li>
+              <li>Diagnosed and resolved connectivity issues with technical teams</li>
+              <li>Gained hands-on exposure to telecommunications infrastructure</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">2021 – Present</span>
+              <span class="timeline-badge">Freelance</span>
+            </div>
+            <h3>Freelance Technical & Creative Services</h3>
+            <h4>Self-Employed</h4>
+            <ul>
+              <li>Developed custom websites and mobile apps for clients across multiple sectors</li>
+              <li>Provided hardware repair and maintenance to 10+ clients</li>
+              <li>Designed 15+ marketing flyers, video content, and promotional materials</li>
+              <li>Produced 20+ music tracks across various digital platforms</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION & CERTIFICATIONS ========== -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title">Education & <span class="accent">Certifications</span></h2>
+      <div class="edu-grid">
+
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-university"></i></div>
+          <div class="edu-body">
+            <span class="edu-date">Jan 2022 – 2026</span>
+            <h3>BSc Cybersecurity</h3>
+            <h4>University of Mines and Technology (UMaT), Tarkwa</h4>
+            <p>Current Level: 400 &nbsp;·&nbsp; Expected Graduation: 2026</p>
+            <p class="coursework">Ethical Hacking · Network Security · Penetration Testing · Secure Software Development · System Administration · Computer Programming</p>
+          </div>
+        </div>
+
+        <div class="edu-card cert-card">
+          <div class="edu-icon"><i class="fas fa-certificate"></i></div>
+          <div class="edu-body">
+            <span class="edu-date">Sep 2024</span>
+            <h3>Ethical Hacking: Metasploit</h3>
+            <h4>Udemy</h4>
+            <p class="cert-id">ID: UC-3f73269a-0192-4386-aff4-4d7de34c3539</p>
+            <a href="https://www.udemy.com/certificate/UC-3f73269a-0192-4386-aff4-4d7de34c3539/" target="_blank" class="btn btn-outline btn-sm">
+              Verify Certificate <i class="fas fa-external-link-alt"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+      <p class="contact-intro">Have a project, collaboration, or opportunity? Let's talk.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:meshablinx38@gmail.com">meshablinx38@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+233599334732">+233 59 933 4732</a>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-linkedin"></i>
+            <a href="https://linkedin.com/in/daniel-agyei-b31950270" target="_blank">linkedin.com/in/daniel-agyei-b31950270</a>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-github"></i>
+            <a href="https://github.com/meshablinx38-code" target="_blank">github.com/meshablinx38-code</a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="What's this about?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p id="form-status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="container">
+      <p>
+        <span class="logo-bracket">[</span>AOD<span class="logo-bracket">]</span>
+        &nbsp;·&nbsp; Agyei Ofori Daniel &nbsp;·&nbsp; Kumasi, Ghana
+      </p>
+      <p class="footer-copy">Designed & built by Daniel · &copy; <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- Scripts -->
+  <script src="js/typing.js"></script>
+  <script src="js/skills.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

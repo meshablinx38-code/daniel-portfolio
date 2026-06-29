@@ -1,0 +1,90 @@
+/* =============================================
+   responsive.css — Daniel Portfolio
+   ============================================= */
+
+/* ---------- Tablet (≤ 900px) ---------- */
+@media (max-width: 900px) {
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-photo {
+    display: flex;
+    justify-content: center;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .edu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Mobile (≤ 640px) ---------- */
+@media (max-width: 640px) {
+
+  :root { --nav-h: 56px; }
+
+  .section { padding: 64px 0; }
+
+  /* Nav */
+  .nav-links {
+    position: fixed;
+    top: var(--nav-h);
+    left: 0; right: 0;
+    background: rgba(10, 14, 23, 0.98);
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    gap: 0;
+    padding: 12px 0 20px;
+    transform: translateY(-120%);
+    transition: transform .3s ease;
+    z-index: 999;
+  }
+  .nav-links.open {
+    transform: translateY(0);
+  }
+  .nav-links li { padding: 10px 32px; }
+  .nav-links a { font-size: .95rem; }
+
+  .nav-toggle { display: flex; }
+
+  /* Hero */
+  .hero-cta {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero-cta .btn { width: 220px; justify-content: center; }
+
+  /* About */
+  .about-facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Timeline */
+  .timeline { padding-left: 20px; }
+  .timeline-dot { left: -18px; }
+
+  /* Projects */
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Edu */
+  .edu-card {
+    flex-direction: column;
+  }
+
+  /* Footer */
+  #footer p { font-size: .72rem; }
+}
